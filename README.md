@@ -151,16 +151,6 @@ The results indicate higher ordering frequency in the free-delivery group, but f
 4. Investigate whether the free-delivery experiment's increase in order frequency can offset the associated delivery-fee reduction.
 5. Continue monitoring contribution per order, order frequency, revenue, and conversion before scaling the initiative.
 
-## Conclusion
-
-The analysis highlights that late-night operations generate meaningful order volume but currently produce a negative contribution after the modeled operating costs.
-
-Bengaluru and Mumbai demonstrate relatively stronger unit economics, while Gurugram and Hyderabad require operational improvements.
-
-The free-delivery experiment shows a statistically significant increase in ordering frequency, but no statistically significant improvement in revenue per customer or conversion rate.
-
-Overall, this project demonstrates how data cleaning, exploratory analysis, unit economics, and hypothesis testing can support business decisions in a quick-commerce environment.
-
 ## Skills Demonstrated
 
 - Data Cleaning and Preprocessing
