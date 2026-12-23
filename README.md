@@ -190,3 +190,22 @@ Overall, this project demonstrates how data cleaning, exploratory analysis, unit
 
 ### 5. Free Delivery A/B Test
 ![A/B Test Comparison](visuals/ab_test_comparison.png)
+
+## Conclusion
+
+The analysis highlights that:
+
+- Bengaluru demonstrates the strongest Night Owl contribution performance.
+- Midnight is the highest-demand period for late-night orders.
+- Night operations currently generate a negative contribution after the modeled operating costs.
+- Free delivery increased average ordering frequency, although revenue improvement was not statistically significant.
+
+The findings suggest opportunities to optimise rider allocation, review city-level operating costs, and evaluate promotional strategies based on incremental contribution.
+
+## Author
+
+**Julekha Shaikh**
+
+Data Analytics | Python | SQL | Business Analysis
+
+[GitHub Profile](https://github.com/sjulekha)
