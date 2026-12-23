@@ -173,3 +173,20 @@ Overall, this project demonstrates how data cleaning, exploratory analysis, unit
 - Statistical Hypothesis Testing
 - Business Insight Generation
 - Data-driven Recommendations
+
+## Business Visualisations
+
+### 1. City-wise Net Revenue
+![City-wise Revenue](visuals/city_wise_revenue.png)
+
+### 2. Night vs Non-Night Revenue
+![Night vs Non-Night](visuals/night_vs_day.png)
+
+### 3. Hourly Night Order Demand
+![Hourly Night Demand](visuals/hourly_night_demand.png)
+
+### 4. City-wise Night Owl Contribution
+![City Contribution](visuals/city_contribution.png)
+
+### 5. Free Delivery A/B Test
+![A/B Test Comparison](visuals/ab_test_comparison.png)
