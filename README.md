@@ -1,5 +1,9 @@
 # Zippto Night Owl – Business Performance & Profitability Analysis
 
+## Project Notebook
+
+[View Complete Jupyter Notebook](notebooks/Zippto_Night_Owl_Business_Analysis.ipynb)
+
 ## Project Overview
 
 Zippto is a quick-commerce business operating across four Indian cities: Bengaluru, Mumbai, Gurugram, and Hyderabad.
@@ -164,22 +168,23 @@ The results indicate higher ordering frequency in the free-delivery group, but f
 - Business Insight Generation
 - Data-driven Recommendations
 
+
 ## Business Visualisations
 
 ### 1. City-wise Net Revenue
-![City-wise Revenue](visuals/city_wise_revenue.png)
+![City-wise Net Revenue](visuals/city_wise_revenue.png)
 
 ### 2. Night vs Non-Night Revenue
-![Night vs Non-Night](visuals/night_vs_day.png)
+![Night vs Non-Night Revenue](visuals/night_vs_day.png)
 
 ### 3. Hourly Night Order Demand
-![Hourly Night Demand](visuals/hourly_night_demand.png)
+![Hourly Night Order Demand](visuals/hourly_night_demand.png)
 
 ### 4. City-wise Night Owl Contribution
-![City Contribution](visuals/city_contribution.png)
+![City-wise Night Owl Contribution](visuals/city_contribution.png)
 
 ### 5. Free Delivery A/B Test
-![A/B Test Comparison](visuals/ab_test_comparison.png)
+![Free Delivery A/B Test](visuals/ab_test_comparison.png)
 
 ## Conclusion
 
