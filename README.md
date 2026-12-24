@@ -197,6 +197,34 @@ The analysis highlights that:
 
 The findings suggest opportunities to optimise rider allocation, review city-level operating costs, and evaluate promotional strategies based on incremental contribution.
 
+
+---
+
+## SQL Analysis (MySQL)
+
+SQL was used to analyse business performance, late-night demand and operational profitability.
+
+### Key SQL Analysis
+
+- Data validation and record verification.
+- City-wise revenue and order analysis.
+- Night vs non-night performance comparison.
+- Hourly night demand analysis.
+- City-wise night profitability.
+- Overall night operating cost and contribution analysis.
+- Break-even order estimation.
+
+### SQL Skills Used
+
+- Aggregate functions: SUM(), COUNT(), AVG()
+- GROUP BY and ORDER BY
+- CASE statements
+- WHERE clause and conditional filtering
+- Mathematical calculations and ROUND()
+
+**SQL Script:** [View SQL Business Analysis](SQL/night_owl_business_analysis.sql)
+
+
 ## Author
 
 **Julekha Shaikh**
