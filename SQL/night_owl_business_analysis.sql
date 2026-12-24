@@ -1,14 +1,11 @@
+-- =====================================================
+-- ZIPPTO NIGHT OWL
+-- Business Performance and Profitability Analysis
+-- Database: MySQL
+-- Table: cleaned_orders
+-- =====================================================
+
 USE zippto_night_owl;
-
-TRUNCATE TABLE cleaned_orders;
-
-LOAD DATA LOCAL INFILE
-'C:/Users/szule/Downloads/Zippto-Night-Owl-Analysis/data/Cleaned/cleaned_orders_mysql.csv'
-INTO TABLE cleaned_orders
-FIELDS TERMINATED BY ','
-OPTIONALLY ENCLOSED BY '"'
-LINES TERMINATED BY '\n'
-IGNORE 1 ROWS;
 
 SELECT COUNT(*) AS total_records
 FROM cleaned_orders;
